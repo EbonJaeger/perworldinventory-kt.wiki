@@ -1,4 +1,4 @@
-![](https://github.com/Gnat008/PerWorldInventory/blob/master/logos/PerWorldInventory-Logo.png)
+![](http://jalu.ch/ext/authme-docs/pwi_banner_main.png)
 
 ***
 
