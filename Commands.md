@@ -2,7 +2,7 @@ All of the commands can be viewed from in-game (or in the console) by entering `
 
 The group modification commands automatically update the `worlds.yml` file, and the changes are used live. This means that you do not need to reload the plugin after using commands to modify your groups.  
 
-Command arguments inside `< >` are required, whereas arguments inside `[ ]` are optional.
+Command arguments inside `< >` are required, whereas arguments inside `[ ]` are optional. Tab completion is supported as well.
 
 ## General Commands
 * `/pwi help` - Display the command help
