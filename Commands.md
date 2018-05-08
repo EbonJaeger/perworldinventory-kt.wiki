@@ -1,6 +1,8 @@
 All of the commands can be viewed from in-game (or in the console) by entering `/pwi help`, but everything will be listed here as well. All commands can be started with either `/pwi` or `/perworldinventory`.  
 
-The group modification commands automatically update the `worlds.yml` file, and the changes are used live. This means that you do not need to reload the plugin after using commands to modify your groups.
+The group modification commands automatically update the `worlds.yml` file, and the changes are used live. This means that you do not need to reload the plugin after using commands to modify your groups.  
+
+Command arguments inside `< >` are required, whereas arguments inside `[ ]` are optional.
 
 ## General Commands
 * `/pwi help` - Display the command help
