@@ -107,17 +107,19 @@ groups:
     - world_nether
     - world_the_end
     default-gamemode: SURVIVAL
+    respawnWorld: world
 ```
 
-This has one group named 'default', and it has three worlds in it. The `default-gamemode` key is only used for figuring out what GameMode a player should be when joining that group if `manage-gamemodes` is enabled in the main config.
+This has one group named 'default', and it has three worlds in it. The `default-gamemode` key is only used for figuring out what GameMode a player should be when joining that group if `manage-gamemodes` is enabled in the main config. As of version 2.1.0, the ability to have PWI set the respawn world after death is supported, and is configured per-group with the `respawnWorld` key. Currently, the respawn world must be in the same group.
 
-A group has three parts: the name, the list of worlds, and the default GameMode. The file hierarchy is like this:
+A group has four parts: the name, the list of worlds, the respawn world, and the default GameMode. The file hierarchy is like this:
 ```yaml
   <group_name>:
     worlds:
     - <world_name>
     - [more worlds if there are more]
     default-gamemode: <GameMode>
+    respawnWorld: <world_name>
 ```
 
 All groups should be under `groups:` (at the top). Thus, a second group after the first could look like this:
@@ -129,11 +131,13 @@ groups:
     - world_nether
     - world_the_end
     default-gamemode: SURVIVAL
+    respawnWorld: world
   creative:
     worlds:
     - creative
     - plotCreative
     default-gamemode: CREATIVE
+    respawnWorld: creative
 ```
 
 Follow the above template, watch the number of spaces, and you will be fine.
