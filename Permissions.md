@@ -1,6 +1,6 @@
 There are a different permission nodes for PWI. All of them are here:
 
-* `perworldinventory.admin` - Defaults to Ops, grants all other permissions  
+* `perworldinventory.admin` - Defaults to Ops, grants all command permissions  
 
 ## Command Permissions
 * `perworldinventory.command.convert` - Allows user to convert data from other plugins
