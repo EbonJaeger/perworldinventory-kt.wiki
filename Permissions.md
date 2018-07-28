@@ -3,10 +3,13 @@ There are a different permission nodes for PWI. All of them are here:
 * `perworldinventory.admin` - Defaults to Ops, grants all other permissions  
 
 ## Command Permissions
-* `perworldinventory.convert` - Allows user to convert data from other plugins
-* `perworldinventory.reload` - Allows user to reload configs and world groups
-* `perworldinventory.version` - Allows user to view the running version of PWI
+* `perworldinventory.command.convert` - Allows user to convert data from other plugins
+* `perworldinventory.command.reload` - Allows user to reload configs and world groups
+* `perworldinventory.command.version` - Allows user to view the running version of PWI
 * `perworldinventory.command.groups.list` - Give the ability to list all of the current groups
+* `perworldinventory.command.groups.info` - Ability to see information about a group
+* `perworldinventory.command.groups.add` - Ability to add a new group via command
+* `perworldinventory.command.groups.remove` - Ability to remove an existing group via command
 * `perworldinventory.command.groups.modify` - Users with this permission can use the in-game commands to modify world groups  
 
 ## Bypass Permissions
