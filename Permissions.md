@@ -4,6 +4,7 @@ There are a different permission nodes for PWI. All of them are here:
 
 ## Command Permissions
 * `perworldinventory.command.convert` - Allows user to convert data from other plugins
+* `perworldinventory.command.migrate` - Allows user to migrate data from older formats
 * `perworldinventory.command.reload` - Allows user to reload configs and world groups
 * `perworldinventory.command.version` - Allows user to view the running version of PWI
 * `perworldinventory.command.groups.list` - Give the ability to list all of the current groups
