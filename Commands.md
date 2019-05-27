@@ -7,6 +7,7 @@ Command arguments inside `< >` are required, whereas arguments inside `[ ]` are 
 ## General Commands
 * `/pwi help` - Display the command help
 * `/pwi convert` - Convert group and player information from Multiverse-Inventories
+* `/pwi migrate` - Migrate player data from older formats (2 and 3) to the latest format (4)
 * `/pwi reload` - Reload both configuration files and updates the world groups
 * `/pwi version` - Show the version of the plugin currently running  
 
